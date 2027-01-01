@@ -137,7 +137,7 @@
   <h3>⚡ 最近 GitHub 活动</h3>
 
   <!--START_SECTION:activity-->
-1. 💪 Opened PR [#101358](https://github.com/NousResearch/hermes-agent/pull/101358) in [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+1. ❗ Opened issue [#1492](https://github.com/NousResearch/hermes-official-plugins/issues/1492) in [NousResearch/hermes-official-plugins](https://github.com/NousResearch/hermes-official-plugins)
   <!--END_SECTION:activity-->
 </details>
 
